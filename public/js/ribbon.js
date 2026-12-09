@@ -3,6 +3,8 @@
  * 创建连接点
  * @param config
  */
+return;
+
 const idRibbon = 'canvasRibbon'
 function createRibbon() {
   !(function () {
